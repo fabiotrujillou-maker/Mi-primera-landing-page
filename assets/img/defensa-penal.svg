@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img" aria-labelledby="penTitle penDesc">
+  <title id="penTitle">Defensa penal</title>
+  <desc id="penDesc">Ilustración de un mazo judicial junto a un código legal.</desc>
+
+  <rect x="0" y="0" width="400" height="260" fill="#f2f5f9"/>
+
+  <!-- Libro / código -->
+  <g stroke="#12233a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M40 196V96a54 54 0 0 1 54 0v100a54 54 0 0 0-54 0Z" fill="#ffffff"/>
+    <path d="M148 196V96a54 54 0 0 0-54 0v100a54 54 0 0 1 54 0Z" fill="#ffffff"/>
+    <path d="M94 96v100"/>
+    <path d="M30 200h128" stroke-width="5"/>
+  </g>
+  <path d="M112 124h26M112 144h26" stroke="#b8935a" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Mazo -->
+  <g transform="rotate(-35 292 96)">
+    <!-- Mango (detrás de la cabeza del mazo) -->
+    <rect x="150" y="87" width="98" height="18" rx="9"
+          fill="#ffffff" stroke="#12233a" stroke-width="5" stroke-linejoin="round"/>
+    <!-- Cabeza del mazo -->
+    <rect x="240" y="74" width="106" height="44" rx="10"
+          fill="#ffffff" stroke="#12233a" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M268 76v40M318 76v40" stroke="#b8935a" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Base del mazo -->
+  <rect x="226" y="182" width="142" height="24" rx="12"
+        fill="#ffffff" stroke="#12233a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M246 196h102" stroke="#b8935a" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+</svg>
