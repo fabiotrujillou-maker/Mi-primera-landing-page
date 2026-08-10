@@ -58,12 +58,20 @@ python3 -m http.server 8000
 
 ## Cómo publicarlo (GitHub Pages)
 
-1. En el repositorio: **Settings → Pages**.
-2. En *Source*, elige la rama y la carpeta raíz (`/root`).
-3. Guarda. En un par de minutos queda disponible en
-   `https://<usuario>.github.io/<repositorio>/`.
+Se publica directamente desde la rama, sin compilar ni instalar nada.
 
-No hay que compilar ni instalar nada: es HTML, CSS y JavaScript puro.
+1. Entra a **Settings → Pages** del repositorio.
+2. En *Source*, elige **Deploy from a branch**.
+3. En *Branch*, selecciona `claude/grupo-defensa-central-landing-2d9m8t` y la carpeta
+   **`/ (root)`**. Presiona **Save**.
+4. Espera un par de minutos. El sitio queda en:
+
+   **https://fabiotrujillou-maker.github.io/Mi-primera-landing-page/**
+
+Desde ahí, cada vez que se suba un cambio a esa rama, el sitio se actualiza solo.
+
+> El archivo `.nojekyll` está para que GitHub publique los archivos tal cual, sin pasarlos
+> por su procesador de plantillas.
 
 ---
 
