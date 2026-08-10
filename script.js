@@ -6,18 +6,18 @@
 
 const CONTACTO = {
   // Correo al que llegarán las solicitudes de reunión.
-  email: 'contacto@grupodefensacentral.cl',
+  email: 'grupodefensacentral@gmail.com',
 
   // WhatsApp en formato internacional, SOLO números:
   // código de país + número, sin +, sin espacios ni guiones.
   // Ejemplo Chile: '56912345678' · México: '5215512345678'
-  whatsapp: '56900000000',
+  whatsapp: '56936596676',
 
   // Cómo se muestra el teléfono en pantalla (formato libre).
-  telefonoVisible: '+56 9 0000 0000',
+  telefonoVisible: '+56 9 3659 6676',
 
   // Dirección de la oficina.
-  direccion: 'Av. Principal 1234, oficina 501',
+  direccion: 'Bombero Salas 1369, oficina 406, Santiago (metro Moneda)',
 
   // Mensaje con el que se abre WhatsApp desde los botones directos.
   saludoWhatsApp: 'Hola Grupo Defensa Central, necesito asesoría legal. ¿Podemos agendar una reunión?',

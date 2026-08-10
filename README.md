@@ -8,21 +8,23 @@ El objetivo del sitio es uno solo: que la persona agende una reunión, por **cor
 
 ---
 
-## ⚠️ Antes de publicar: cambia los datos de contacto
+## Datos de contacto
 
-Los datos de contacto que vienen en el sitio son **de ejemplo**. Ábrelos en
-[`script.js`](script.js) — están todos juntos al inicio del archivo, en el bloque `CONTACTO`:
+Están todos juntos al inicio de [`script.js`](script.js), en el bloque `CONTACTO`:
 
 ```js
 const CONTACTO = {
-  email: 'contacto@grupodefensacentral.cl',   // ← tu correo real
-  whatsapp: '56900000000',                    // ← tu WhatsApp, solo números
-  telefonoVisible: '+56 9 0000 0000',         // ← cómo se ve en pantalla
-  direccion: 'Av. Principal 1234, oficina 501',
+  email: 'grupodefensacentral@gmail.com',
+  whatsapp: '56936596676',                    // solo números, con código de país
+  telefonoVisible: '+56 9 3659 6676',         // cómo se ve en pantalla
+  direccion: 'Bombero Salas 1369, oficina 406, Santiago (metro Moneda)',
   saludoWhatsApp: '...',                      // mensaje inicial de WhatsApp
   asuntoCorreo: '...'                         // asunto del correo
 };
 ```
+
+Cambiando ese bloque se actualizan **todos** los botones, enlaces y textos del sitio a la vez:
+el botón flotante, los del hero, el panel de contacto, el pie de página y el formulario.
 
 ### Cómo se escribe el número de WhatsApp
 
@@ -34,9 +36,6 @@ Va **solo con números**: código de país + número, sin `+`, sin espacios ni g
 | Colombia | 300 123 4567 | `573001234567` |
 | Perú | 987 654 321 | `51987654321` |
 | México | 55 1234 5678 | `525512345678` |
-
-Cambiando ese bloque se actualizan **todos** los botones, enlaces y textos del sitio a la vez:
-el botón flotante, los del hero, el panel de contacto, el pie de página y el formulario.
 
 ### Otros datos que conviene revisar
 
